@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ภูมิภัทร์ กองเพชร | Resume</title>
+<style>
+:root{--yellow:#ffbf4d;--black:#222;--white:#fff;--muted:#666}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,"Noto Sans Thai",sans-serif;background:#f4f4f4;color:var(--black);line-height:1.65}
+header{background:var(--black);color:white;border-bottom:8px solid var(--yellow);padding:28px 7%;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}.identity{display:flex;align-items:center;gap:22px}.profile{width:118px;height:118px;object-fit:cover;border-radius:50%;border:5px solid var(--yellow);background:#fff;flex-shrink:0}@media(max-width:520px){.identity{align-items:flex-start}.profile{width:84px;height:84px}}
+header h1{font-size:clamp(26px,4vw,42px);margin:0}header p{margin:5px 0;color:#ddd}
+.actions{display:flex;gap:10px}.btn{border:0;border-radius:6px;padding:10px 16px;font-weight:bold;cursor:pointer;text-decoration:none;display:inline-block}.yellow{background:var(--yellow);color:#222}.outline{background:transparent;color:white;border:1px solid white}
+main{max-width:1100px;margin:30px auto;padding:0 18px;display:grid;grid-template-columns:300px 1fr;gap:22px}
+.card{background:white;border-radius:12px;padding:24px;box-shadow:0 4px 18px #0000000b;margin-bottom:20px}
+h2{font-size:21px;margin:0 0 16px;border-left:6px solid var(--yellow);padding-left:12px}
+h3{margin:8px 0 4px}.tag{display:inline-block;background:#fff0cf;padding:5px 10px;border-radius:20px;margin:4px;font-size:14px}
+.contact a{color:inherit;text-decoration:none;overflow-wrap:anywhere}.project{border-left:2px solid var(--yellow);padding:0 0 18px 18px;margin-left:8px;position:relative}.project:before{content:"";width:12px;height:12px;background:var(--yellow);border:2px solid white;border-radius:50%;position:absolute;left:-8px;top:5px}
+footer{text-align:center;color:#777;padding:25px}
+@media(max-width:760px){main{grid-template-columns:1fr}header{padding:24px 5%}}
+</style>
+</head>
+<body>
+<header>
+<div>
+<h1 data-th="ภูมิภัทร์ กองเพชร" data-en="Poommipat Kongpet">ภูมิภัทร์ กองเพชร</h1>
+<p data-th="นักศึกษาวิทยาการคอมพิวเตอร์ | สนใจงานพัฒนาซอฟต์แวร์" data-en="Computer Science Student | Aspiring Software Developer">นักศึกษาวิทยาการคอมพิวเตอร์ | สนใจงานพัฒนาซอฟต์แวร์</p>
+</div>
+<div class="actions">
+<button class="btn outline" onclick="toggleLang()">TH / EN</button>
+<a class="btn yellow" href="resume.pdf" download data-th="ดาวน์โหลดเรซูเม่ PDF" data-en="Download Resume PDF">ดาวน์โหลดเรซูเม่ PDF</a>
+</div>
+</header>
+<main>
+<aside>
+<section class="card">
+<h2 data-th="ติดต่อ" data-en="Contact">ติดต่อ</h2>
+<div class="contact">
+<p>☎ <a href="tel:0930655479">093-065-5479</a></p>
+<p>✉ <a href="mailto:poommipatkongpet@gmail.com">poommipatkongpet@gmail.com</a></p>
+<p>◎ @pmpkp</p>
+</div>
+</section>
+<section class="card">
+<h2 data-th="ทักษะ" data-en="Skills">ทักษะ</h2>
+<span class="tag">C</span><span class="tag">C++</span><span class="tag">C#</span><span class="tag">SQL</span>
+<p data-th="ออกแบบและพัฒนาเกม" data-en="Game design and development">ออกแบบและพัฒนาเกม</p>
+<p data-th="Git · Visual Studio Code · Google Colab" data-en="Git · Visual Studio Code · Google Colab">Git · Visual Studio Code · Google Colab</p>
+</section>
+<section class="card">
+<h2 data-th="ภาษา" data-en="Languages">ภาษา</h2>
+<p data-th="ภาษาไทย — ดีเยี่ยม" data-en="Thai — Excellent">ภาษาไทย — ดีเยี่ยม</p>
+<p data-th="ภาษาอังกฤษ — พอสื่อสาร" data-en="English — Conversational">ภาษาอังกฤษ — พอสื่อสาร</p>
+</section>
+</aside>
+<div>
+<section class="card">
+<h2 data-th="เกี่ยวกับฉัน" data-en="About Me">เกี่ยวกับฉัน</h2>
+<p data-th="นักศึกษาคณะวิทยาศาสตร์ สาขาวิทยาการคอมพิวเตอร์ มหาวิทยาลัยราชภัฏอุดรธานี สนใจงานพัฒนาซอฟต์แวร์และระบบงานภายในองค์กร มุ่งเรียนรู้จากงานจริงและพัฒนาทักษะด้านการเขียนโปรแกรมอย่างต่อเนื่อง"
+data-en="Computer Science student in the Faculty of Science at Udon Thani Rajabhat University. Interested in software development and internal business systems, eager to learn through real-world work and continuously improve programming skills.">นักศึกษาคณะวิทยาศาสตร์ สาขาวิทยาการคอมพิวเตอร์ มหาวิทยาลัยราชภัฏอุดรธานี สนใจงานพัฒนาซอฟต์แวร์และระบบงานภายในองค์กร มุ่งเรียนรู้จากงานจริงและพัฒนาทักษะด้านการเขียนโปรแกรมอย่างต่อเนื่อง</p>
+</section>
+<section class="card">
+<h2 data-th="ประวัติการศึกษา" data-en="Education">ประวัติการศึกษา</h2>
+<h3 data-th="มหาวิทยาลัยราชภัฏอุดรธานี" data-en="Udon Thani Rajabhat University">มหาวิทยาลัยราชภัฏอุดรธานี</h3>
+<p data-th="คณะวิทยาศาสตร์ · สาขาวิทยาการคอมพิวเตอร์" data-en="Faculty of Science · Computer Science">คณะวิทยาศาสตร์ · สาขาวิทยาการคอมพิวเตอร์</p>
+<p data-th="มัธยมศึกษาตอนต้น — โรงเรียนอุดรพิชัยรักษ์" data-en="Lower Secondary — Udon Phichairak School">มัธยมศึกษาตอนต้น — โรงเรียนอุดรพิชัยรักษ์</p>
+<small data-th="รหัสนักศึกษา: 67040249101" data-en="Student ID: 67040249101">รหัสนักศึกษา: 67040249101</small>
+</section>
+<section class="card">
+<h2 data-th="ผลงานและโปรเจกต์" data-en="Projects">ผลงานและโปรเจกต์</h2>
+<div class="project">
+<h3 data-th="ระบบฐานข้อมูลจัดการสวนสัตว์" data-en="Zoo Database Management System">ระบบฐานข้อมูลจัดการสวนสัตว์</h3>
+<p data-th="ออกแบบโครงสร้างฐานข้อมูลสำหรับระบบจัดการสวนสัตว์ แบ่งข้อมูลเป็นตารางและกำหนดความสัมพันธ์ เพื่อจัดเก็บข้อมูลสัตว์ สายพันธุ์ พื้นที่เลี้ยง ผู้ดูแล และตารางการให้อาหารอย่างเป็นระบบ"
+data-en="Designed a relational database structure for zoo management, organizing tables and relationships to manage animal records, species, habitats, caretakers, and feeding schedules.">ออกแบบโครงสร้างฐานข้อมูลสำหรับระบบจัดการสวนสัตว์ แบ่งข้อมูลเป็นตารางและกำหนดความสัมพันธ์ เพื่อจัดเก็บข้อมูลสัตว์ สายพันธุ์ พื้นที่เลี้ยง ผู้ดูแล และตารางการให้อาหารอย่างเป็นระบบ</p>
+<span class="tag">SQL</span><span class="tag">Database Design</span>
+</div>
+<div class="project">
+<h3 data-th="การ Query ข้อมูลหลายตารางด้วย JOIN" data-en="Multi-Table Queries with JOIN">การ Query ข้อมูลหลายตารางด้วย JOIN</h3>
+<p data-th="ฝึกใช้ SQL JOIN เชื่อมโยงข้อมูลจากหลายตารางในฐานข้อมูลระบบขายสินค้าและสั่งซื้อ เพื่อนำข้อมูลมาวิเคราะห์ เช่น ข้อมูลลูกค้าและพนักงาน ยอดขาย ประเภทสินค้า จำนวนใบสั่งซื้อ บริษัทตัวแทนจำหน่าย ขนส่ง และการกรองข้อมูลตามเงื่อนไข"
+data-en="Practiced SQL JOIN queries to connect multiple tables in a sales and ordering database, supporting analysis of customers, employees, sales, product categories, orders, distributors, shipping, and filtered results.">ฝึกใช้ SQL JOIN เชื่อมโยงข้อมูลจากหลายตารางในฐานข้อมูลระบบขายสินค้าและสั่งซื้อ เพื่อนำข้อมูลมาวิเคราะห์ เช่น ข้อมูลลูกค้าและพนักงาน ยอดขาย ประเภทสินค้า จำนวนใบสั่งซื้อ บริษัทตัวแทนจำหน่าย ขนส่ง และการกรองข้อมูลตามเงื่อนไข</p>
+<span class="tag">SQL</span><span class="tag">JOIN</span><span class="tag">Data Query</span>
+</div>
+</section>
+</div>
+</main>
+<footer>© <span id="year"></span> Poommipat Kongpet · Resume Portfolio</footer>
+<script>
+let lang="th";
+function toggleLang(){lang=lang==="th"?"en":"th";document.documentElement.lang=lang;document.querySelectorAll("[data-th]").forEach(el=>el.textContent=el.dataset[lang]);}
+document.getElementById("year").textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
